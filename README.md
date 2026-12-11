@@ -8,6 +8,14 @@ I'm a university student building my software development skills through persona
 - 💻 Building personal and academic projects
 - 🌱 Focused on growing my programming and problem-solving skills
 
+## Areas of Interest
+
+- Software Engineering
+- Full-Stack Development
+- Backend Development
+- Software Architecture
+- Problem Solving
+
 ## Technical Skills
 
 ### Programming Languages
