@@ -1,16 +1,44 @@
-## Hi there 👋
+# Hi, I'm Ilir Tzaferai 👋
 
-<!--
-**ilirtzf/ilirtzf** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a university student building my software development skills through personal and academic projects. I enjoy learning by creating practical applications and improving them over time.
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 University student exploring software development
+- 💻 Building personal and academic projects
+- 🌱 Focused on growing my programming and problem-solving skills
+
+## Technical Skills
+
+### Programming Languages
+
+[![Java](https://img.shields.io/badge/Java-used%20in%20GadgetShop-ED8B00?logo=openjdk&logoColor=white)](https://github.com/ilirtzf/GadgetShop)
+
+### Frameworks and Tools
+
+[![Java Swing](https://img.shields.io/badge/Java%20Swing-GUI-6D4AFF)](https://github.com/ilirtzf/GadgetShop)
+[![Maven](https://img.shields.io/badge/Maven-build%20tool-C71A36?logo=apachemaven&logoColor=white)](https://github.com/ilirtzf/GadgetShop)
+
+*These technologies are shown because they are used in my public GadgetShop project; this list isn't a claim of professional experience.*
+
+## Featured Projects
+
+### [GadgetShop](https://github.com/ilirtzf/GadgetShop)
+
+A Java Swing desktop application for managing mobile phones and MP3 players. Add gadgets, view the current collection, and simulate calls or music downloads.
+
+## Currently Learning
+
+- [Add the languages, frameworks, or topics you're currently learning]
+
+## GitHub Statistics
+
+<p>
+  <img height="150" src="https://github-readme-stats.vercel.app/api?username=ilirtzf&show_icons=true&hide_title=true" alt="Ilir's GitHub statistics" />
+  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ilirtzf&layout=compact" alt="Most-used languages in Ilir's public repositories" />
+</p>
+
+## Contact
+
+- Email: [Add your preferred email address](mailto:YOUR_EMAIL)
+- LinkedIn: [Add your LinkedIn profile](https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME/)
