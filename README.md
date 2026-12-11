@@ -14,6 +14,7 @@ I'm a university student building my software development skills through persona
 - Full-Stack Development
 - Backend Development
 - Software Architecture
+- Artificial Intelligence and Machine Learning
 - Problem Solving
 
 ## Technical Skills
@@ -34,6 +35,10 @@ I'm a university student building my software development skills through persona
 ### [GadgetShop](https://github.com/ilirtzf/GadgetShop)
 
 A Java Swing desktop application for managing mobile phones and MP3 players. Add gadgets, view the current collection, and simulate calls or music downloads.
+
+## Currently Working On
+
+- An AI and machine learning project. *(Add its name and a short description when you're ready to share more.)*
 
 ## Currently Learning
 
