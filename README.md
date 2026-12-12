@@ -1,11 +1,11 @@
 # Hi, I'm Ilir Tzaferai 👋
 
-I'm a university student building my software development skills through personal and academic projects. I enjoy learning by creating practical applications and improving them over time.
+I'm a university student building my software development skills through hands-on practice. I enjoy learning by creating practical applications and improving them over time.
 
 ## About Me
 
 - 🎓 University student exploring software development
-- 💻 Building personal and academic projects
+- 💻 Building practical software development skills
 - 🌱 Focused on growing my programming and problem-solving skills
 
 ## Areas of Interest
@@ -21,24 +21,20 @@ I'm a university student building my software development skills through persona
 
 ### Programming Languages
 
-[![Java](https://img.shields.io/badge/Java-used%20in%20GadgetShop-ED8B00?logo=openjdk&logoColor=white)](https://github.com/ilirtzf/GadgetShop)
+[![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white)](https://www.java.com/)
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 
 ### Frameworks and Tools
 
-[![Java Swing](https://img.shields.io/badge/Java%20Swing-GUI-6D4AFF)](https://github.com/ilirtzf/GadgetShop)
-[![Maven](https://img.shields.io/badge/Maven-build%20tool-C71A36?logo=apachemaven&logoColor=white)](https://github.com/ilirtzf/GadgetShop)
+[![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)](https://nodejs.org/)
+[![Java Swing](https://img.shields.io/badge/Java%20Swing-GUI-6D4AFF)](https://docs.oracle.com/javase/8/docs/technotes/guides/swing/)
+[![Maven](https://img.shields.io/badge/Maven-build%20tool-C71A36?logo=apachemaven&logoColor=white)](https://maven.apache.org/)
 
-*These technologies are shown because they are used in my public GadgetShop project; this list isn't a claim of professional experience.*
+### Databases
 
-## Featured Projects
+[![MongoDB](https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white)](https://www.mongodb.com/)
 
-### [GadgetShop](https://github.com/ilirtzf/GadgetShop)
-
-A Java Swing desktop application for managing mobile phones and MP3 players. Add gadgets, view the current collection, and simulate calls or music downloads.
-
-## Currently Working On
-
-- An AI and machine learning project. *(Add its name and a short description when you're ready to share more.)*
+*These are technologies I have used and am continuing to develop my skills with.*
 
 ## Currently Learning
 
