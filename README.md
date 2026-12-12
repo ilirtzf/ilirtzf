@@ -1,53 +1,62 @@
-# Hi, I'm Ilir Tzaferai 👋
+# Hi, I'm Ilir Tzaferai
 
-I'm a university student building my software development skills through hands-on practice. I enjoy learning by creating practical applications and improving them over time.
+I'm a university student and software developer focused on building practical applications and strengthening my programming, backend, and full-stack development skills.
 
-## About Me
+## About
 
-- 🎓 University student exploring software development
-- 💻 Building practical software development skills
-- 🌱 Focused on growing my programming and problem-solving skills
+- University student interested in software engineering and practical problem solving
+- Experience building Java applications and web systems
+- Learning to design maintainable applications with clear structure and useful features
+- Interested in full-stack development, backend systems, databases, and artificial intelligence
 
-## Areas of Interest
+## Featured Project
 
-- Software Engineering
-- Full-Stack Development
-- Backend Development
-- Software Architecture
-- Artificial Intelligence and Machine Learning
-- Problem Solving
+### [Student Grade Tracker](https://github.com/ilirtzf/StudentGradeTracker)
+
+A Java and Jakarta EE web application for managing a student's modules and assessment grades.
+
+- Account registration, login, and profile management
+- Email verification and password recovery
+- Module and assessment CRUD operations
+- Weighted grade calculations and progress tracking
+- Grade requirement calculator
+- Dashboard summaries for modules and performance
+
+**Built with:** Java 17, Jakarta EE 10, JSP, Servlets, Maven, MySQL, and Jakarta Mail
 
 ## Technical Skills
 
-### Programming Languages
+### Languages
 
-[![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white)](https://www.java.com/)
-[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![HTML](https://img.shields.io/badge/HTML-E34F26?logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-1572B6?logo=css&logoColor=white)
 
-### Frameworks and Tools
+### Technologies
 
-[![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)](https://nodejs.org/)
-[![Java Swing](https://img.shields.io/badge/Java%20Swing-GUI-6D4AFF)](https://docs.oracle.com/javase/8/docs/technotes/guides/swing/)
-[![Maven](https://img.shields.io/badge/Maven-build%20tool-C71A36?logo=apachemaven&logoColor=white)](https://maven.apache.org/)
+![Jakarta EE](https://img.shields.io/badge/Jakarta%20EE-10-1D3557)
+![JSP](https://img.shields.io/badge/JSP-007396)
+![Servlets](https://img.shields.io/badge/Servlets-Jakarta%20EE-1D3557)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-C71A36?logo=apachemaven&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
+![Java Swing](https://img.shields.io/badge/Java%20Swing-6D4AFF)
 
-### Databases
+## Areas of Interest
 
-[![MongoDB](https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white)](https://www.mongodb.com/)
-
-*These are technologies I have used and am continuing to develop my skills with.*
-
-## Currently Learning
-
-- [Add the languages, frameworks, or topics you're currently learning]
+- Software engineering
+- Full-stack and backend development
+- Database-driven applications
+- Application architecture
+- Artificial intelligence and machine learning
+- Algorithms and problem solving
 
 ## GitHub Statistics
 
 <p>
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=ilirtzf&show_icons=true&hide_title=true" alt="Ilir's GitHub statistics" />
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ilirtzf&layout=compact" alt="Most-used languages in Ilir's public repositories" />
+  <img height="150" src="https://github-readme-stats.vercel.app/api?username=ilirtzf&show_icons=true&hide_title=true" alt="GitHub statistics" />
+  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ilirtzf&layout=compact" alt="Most-used programming languages" />
 </p>
-
-## Contact
-
-- Email: [Add your preferred email address](mailto:YOUR_EMAIL)
-- LinkedIn: [Add your LinkedIn profile](https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME/)
