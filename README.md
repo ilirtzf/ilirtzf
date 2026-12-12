@@ -1,4 +1,4 @@
-# Hi, I'm Ilir Tzaferai
+# Hi, I'm Ilir
 
 I'm a university student and software developer focused on building practical applications and strengthening my programming, backend, and full-stack development skills.
 
