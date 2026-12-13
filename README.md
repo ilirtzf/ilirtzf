@@ -9,20 +9,7 @@ I'm a university student and software developer focused on building practical ap
 - Learning to design maintainable applications with clear structure and useful features
 - Interested in full-stack development, backend systems, databases, and artificial intelligence
 
-## Featured Project
 
-### [Student Grade Tracker](https://github.com/ilirtzf/StudentGradeTracker)
-
-A Java and Jakarta EE web application for managing a student's modules and assessment grades.
-
-- Account registration, login, and profile management
-- Email verification and password recovery
-- Module and assessment CRUD operations
-- Weighted grade calculations and progress tracking
-- Grade requirement calculator
-- Dashboard summaries for modules and performance
-
-**Built with:** Java 17, Jakarta EE 10, JSP, Servlets, Maven, MySQL, and Jakarta Mail
 
 ## Technical Skills
 
